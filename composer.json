@@ -1,0 +1,32 @@
+{
+    "name": "struktal/struktal-jsonc-parser",
+    "description": "PHP library to parse JSONC into JSON",
+    "keywords": [
+        "jsonc",
+        "json",
+        "parser"
+    ],
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "struktal\\JSONCParser\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.3.0"
+    },
+    "require-dev": {
+        "pestphp/pest": "^5.0"
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "scripts": {
+        "test": [
+            "vendor/bin/pest"
+        ]
+    }
+}
